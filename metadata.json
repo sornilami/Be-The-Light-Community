@@ -1,0 +1,11 @@
+{
+  "name": "Be The Light Community",
+  "description": "Sebuah aplikasi komunitas Kristen untuk memberdayakan masyarakat, berbagi kasih Yesus, dan mempererat persaudaraan melalui aksi sosial dan pertumbuhan rohani.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
